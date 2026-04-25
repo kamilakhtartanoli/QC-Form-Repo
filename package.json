@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "qcform",
   "private": true,
   "version": "0.0.0",
@@ -36,5 +37,10 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.5.0",
     "vite": "^8.0.9"
+=======
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.3",
+    "tailwindcss": "^4.2.3"
+>>>>>>> 1f49f7b (5:17 PM 25-4-26)
   }
 }
